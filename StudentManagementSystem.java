@@ -85,6 +85,7 @@ public class StudentManagementSystem {
         }
         bufferedWriter.close();
         bufferedReader.close();
+        file.delete();
         file2.renameTo(file);
         
     }
